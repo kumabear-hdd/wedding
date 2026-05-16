@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Undangan Pernikahan Aria & Dirga — 22 September 2024, Bandung." />
+  <title>Aria & Dirga Wedding Invitation</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Material Symbols -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>" />
+</head>
+<body>
+
+<!-- =====================================================
+     BACKGROUND AUDIO (optional — add your .mp3 src)
+     ===================================================== -->
+<audio id="bg-audio" loop>
+  <!-- <source src="music/wedding-bg.mp3" type="audio/mpeg" /> -->
+</audio>
+
+<!-- =====================================================
+     HEADER / NAVBAR
+     ===================================================== -->
+<header id="site-header" class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="header-logo" aria-label="Kembali ke atas">Aria & Dirga</a>
+
+    <nav class="header-nav" aria-label="Menu utama">
+      <a href="#couple">The Couple</a>
+      <a href="#event">Event</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#rsvp">RSVP</a>
+      <a href="#rsvp" class="btn-open-inv">Open Invitation</a>
+    </nav>
+
+    <button id="btn-menu-toggle" class="btn-menu-toggle" aria-label="Buka menu" aria-expanded="false">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Full-screen Menu -->
+<div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Navigasi">
+  <button id="btn-menu-close" class="btn-menu-close" aria-label="Tutup menu">
+    <span class="material-symbols-outlined">close</span>
+  </button>
+  <a href="#couple">The Couple</a>
+  <a href="#event">Event</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#gift">Gift</a>
+  <a href="#rsvp">RSVP</a>
+</div>
+
+<!-- =====================================================
+     MUSIC FAB
+     ===================================================== -->
+<button id="music-fab" class="music-fab" aria-label="Putar musik">
+  <span class="material-symbols-outlined">music_note</span>
+</button>
+
+<!-- =====================================================
+     HERO SECTION
+     ===================================================== -->
+<section class="hero" aria-label="Hero undangan">
+  <div class="hero-bg">
+    <img
+      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDqrcpA3uSOqAokgNex2bCvTNKd1MRAPCToKUH0edFHc1fK19BuZ8ZRBdHI-hSD2ImhcAHXzG1jmV8OeiTH12aatzrY9Zxcwl_GX3FlcVGJNkmMOK8nemS-etYiSsuN3YAUBo27nAKy1_Z8u8_Om9PK5ZfjIPYQXCN6kYhP4pRheIYSMG3vtrSk0o3WWugOUYEk5mydBp88NfTWi-xn8jL_ZDUXGBGYk4VOrgGzu9kmSt3mJF5pXprOR1tr_WQutyPUZAgZK7rQVEI"
+      alt="Latar belakang kebun teh Bandung"
+    />
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">The Wedding of</p>
+    <h1 class="hero-title">Aria &amp; Dirga</h1>
+
+    <div class="hero-card">
+      <p class="hero-card-quote">
+        "Ngagaduhan kabagjaan, kami ngahaturkeun ondangan ka anjeun pikeun nyaksian beungkeutan asih kami."
+      </p>
+      <a href="#couple" class="btn-primary">
+        Buka Undangan
+        <span class="material-symbols-outlined icon" aria-hidden="true">expand_more</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- =====================================================
+     OPENING QUOTE
+     ===================================================== -->
+<section class="quote-section" aria-labelledby="quote-heading">
+  <div class="container">
+    <span class="ornament material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">favorite</span>
+    <p class="quote-text" id="quote-heading" data-reveal>
+      "Di antara tanda-tanda kakawasaan-Na nyaéta Anjeunna nyiptakeun pikeun maraneh pasangan tina jenis maraneh sorangan, supaya maraneh ngarasa tentram ka manehna."
+    </p>
+    <div class="ornament-line" aria-hidden="true"><span class="material-symbols-outlined">spa</span></div>
+    <p class="quote-source" data-reveal data-reveal-delay="1">QS. Ar-Rum: 21</p>
+  </div>
+</section>
+
+<!-- =====================================================
+     COUPLE SECTION
+     ===================================================== -->
+<section id="couple" class="couple-section" aria-labelledby="couple-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow" data-reveal>Sampurasun</span>
+      <h2 class="section-title" id="couple-title" data-reveal data-reveal-delay="1">Mempelai</h2>
+      <p class="section-subtitle" data-reveal data-reveal-delay="2">Kalayan asmana Allah Nu Maha Welas tur Maha Asih</p>
+    </div>
+
+    <div class="couple-grid">
+      <!-- Groom -->
+      <article class="couple-card" data-reveal>
+        <div class="couple-photo">
+          <img
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-Og7Y-q8Auz_bfoVmJLQN0iufa_it_xHG4TWLy6b-jCIOLpRzlBNu4o8_il6MK1JdFZHeb35ZYrDMbQtJJ4MCwon3z5rxxTN9k90yDuuGFtWfRv8GrvpzzoSBkat9fZhXStI01yurqN-IcT-m__wPlTbwFg8tlKbd3uKbH2U1qmgX_RC86PKET4SaJtT8CJpk38yqm_bhrYJf4xa9sQwjexYt-TzclnZ3t1jPsIv1E16KwTx4hXK6QVacffZbribFCOYuh-Ci-F4"
+            alt="Dirga Syahputra — mempelai pria"
+          />
+        </div>
+        <h3 class="couple-name">Dirga Syahputra</h3>
+        <p class="couple-parents">Putra ti Bapak H. Ahmad<br>&amp; Ibu Hj. Siti</p>
+        <div class="couple-social">
+          <a href="#" class="social-btn" aria-label="Instagram Dirga">
+            <span class="material-symbols-outlined">photo_camera</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Ampersand -->
+      <div class="couple-divider" aria-hidden="true">
+        <div class="couple-divider-inner">
+          <div class="couple-divider-line"></div>
+          <span class="couple-divider-symbol">&amp;</span>
+          <div class="couple-divider-line"></div>
+        </div>
+      </div>
+
+      <!-- Bride -->
+      <article class="couple-card" data-reveal data-reveal-delay="2">
+        <div class="couple-photo">
+          <img
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJSMf6Omw5A7SMYAB8yhqaZFdmTOzmIU-y_VzGVNF7nKxB2xjdGDYGx9IjB0DHRVoGtMdRQAG6fJN59zzBzJp3UfOVQYhd-o4rNfMNgp11NzWJfvpwhpT-rJiTbyPGpNJ6EHnNORZNzeqk5nD1xUwrhNzE8LH_Rc0SbRLydGSVbs2iFODmOkEwe08exl-XBmAdOkwDCrg8Hc7PPxWP_ykXTFPpZFf9kdbWNbwWH9KwES7xfCRZYhMnpkGyGQjQCj2TvkNC3FDVzxE"
+            alt="Aria Larasati — mempelai wanita"
+          />
+        </div>
+        <h3 class="couple-name">Aria Larasati</h3>
+        <p class="couple-parents">Putri ti Bapak Ir. Hermawan<br>&amp; Ibu Lilis</p>
+        <div class="couple-social">
+          <a href="#" class="social-btn" aria-label="Instagram Aria">
+            <span class="material-symbols-outlined">photo_camera</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     COUNTDOWN SECTION
+     ===================================================== -->
+<section class="countdown-section" aria-labelledby="countdown-title">
+  <div class="container">
+    <span class="section-eyebrow" data-reveal>Counting Down to Forever</span>
+    <div class="countdown-grid" role="timer" aria-label="Hitung mundur menuju pernikahan">
+      <div class="countdown-item" data-reveal data-reveal-delay="1">
+        <span class="countdown-number" id="countdown-days">00</span>
+        <span class="countdown-label">Dinten</span>
+      </div>
+      <div class="countdown-item" data-reveal data-reveal-delay="2">
+        <span class="countdown-number" id="countdown-hours">00</span>
+        <span class="countdown-label">Tabuh</span>
+      </div>
+      <div class="countdown-item" data-reveal data-reveal-delay="3">
+        <span class="countdown-number" id="countdown-minutes">00</span>
+        <span class="countdown-label">Menit</span>
+      </div>
+      <div class="countdown-item" data-reveal data-reveal-delay="4">
+        <span class="countdown-number" id="countdown-seconds">00</span>
+        <span class="countdown-label">Detik</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     LOVE STORY / TIMELINE
+     ===================================================== -->
+<section class="story-section" aria-labelledby="story-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow" data-reveal>Perjalanan Kami</span>
+      <h2 class="section-title" id="story-title" data-reveal data-reveal-delay="1">Carios Asih</h2>
+      <p class="section-subtitle" data-reveal data-reveal-delay="2">Lalampahan cinta anu pinuh ku kabagjaan</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-track" aria-hidden="true"></div>
+
+      <!-- Item 1 -->
+      <div class="timeline-item">
+        <div class="timeline-content" data-reveal>
+          <span class="timeline-date">Maret 2021</span>
+          <h3 class="timeline-title">Tepang Munggaran</h3>
+          <p class="timeline-desc">Mimiti patepang di hiji tempat anu asri, silih simpen rasa dina jero hate.</p>
+        </div>
+        <div class="timeline-node" aria-hidden="true">
+          <div class="timeline-dot">
+            <span class="material-symbols-outlined">spa</span>
+          </div>
+        </div>
+        <div></div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="timeline-item">
+        <div></div>
+        <div class="timeline-node" aria-hidden="true">
+          <div class="timeline-dot">
+            <span class="material-symbols-outlined">diamond</span>
+          </div>
+        </div>
+        <div class="timeline-content" data-reveal data-reveal-delay="1">
+          <span class="timeline-date">Januari 2023</span>
+          <h3 class="timeline-title">Beungkeutan Asih</h3>
+          <p class="timeline-desc">Silih jangji bakal babarengan, ngalengkah mapay jalan anu sarua.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="timeline-item">
+        <div class="timeline-content" data-reveal data-reveal-delay="1">
+          <span class="timeline-date">September 2024</span>
+          <h3 class="timeline-title">Waktosna Nikah</h3>
+          <p class="timeline-desc">Mugi Gusti ngaberkahan lengkah urang dina dinten anu sakral ieu.</p>
+        </div>
+        <div class="timeline-node" aria-hidden="true">
+          <div class="timeline-dot">
+            <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">favorite</span>
+          </div>
+        </div>
+        <div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     EVENT DETAILS
+     ===================================================== -->
+<section id="event" class="event-section" aria-labelledby="event-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow" data-reveal>Save the Date</span>
+      <h2 class="section-title" id="event-title" data-reveal data-reveal-delay="1">Detail Acara</h2>
+    </div>
+
+    <div class="event-grid">
+      <!-- Akad Nikah -->
+      <div class="event-card akad" data-reveal>
+        <h3 class="event-card-title">Akad Nikah</h3>
+        <ul class="event-detail-list">
+          <li>
+            <span class="event-detail-icon material-symbols-outlined">calendar_today</span>
+            <div>
+              <span class="event-detail-label">Dinten &amp; Tanggal</span>
+              <span class="event-detail-value">Minggu, 22 September 2024</span>
+            </div>
+          </li>
+          <li>
+            <span class="event-detail-icon material-symbols-outlined">schedule</span>
+            <div>
+              <span class="event-detail-label">Waktos</span>
+              <span class="event-detail-value">08:00 – 10:00 WIB</span>
+            </div>
+          </li>
+          <li>
+            <span class="event-detail-icon material-symbols-outlined">location_on</span>
+            <div>
+              <span class="event-detail-label">Tempat</span>
+              <span class="event-detail-value">Masjid Raya Al-Jabbar, Bandung</span>
+            </div>
+          </li>
+        </ul>
+        <a
+          href="https://maps.google.com/?q=Masjid+Raya+Al-Jabbar+Bandung"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-maps"
+        >
+          View on Maps
+        </a>
+      </div>
+
+      <!-- Resepsi -->
+      <div class="event-card resepsi" data-reveal data-reveal-delay="1">
+        <h3 class="event-card-title">Resepsi</h3>
+        <ul class="event-detail-list">
+          <li>
+            <span class="event-detail-icon material-symbols-outlined">calendar_today</span>
+            <div>
+              <span class="event-detail-label">Dinten &amp; Tanggal</span>
+              <span class="event-detail-value">Minggu, 22 September 2024</span>
+            </div>
+          </li>
+          <li>
+            <span class="event-detail-icon material-symbols-outlined">schedule</span>
+            <div>
+              <span class="event-detail-label">Waktos</span>
+              <span class="event-detail-value">11:00 – 15:00 WIB</span>
+            </div>
+          </li>
+          <li>
+            <span class="event-detail-icon material-symbols-outlined">location_on</span>
+            <div>
+              <span class="event-detail-label">Tempat</span>
+              <span class="event-detail-value">InterContinental Bandung Dago Pakar</span>
+            </div>
+          </li>
+        </ul>
+        <a
+          href="https://maps.google.com/?q=InterContinental+Bandung+Dago+Pakar"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-maps"
+        >
+          View on Maps
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     GALLERY
+     ===================================================== -->
+<section id="gallery" class="gallery-section" aria-labelledby="gallery-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow" data-reveal>Potret Bahagia</span>
+      <h2 class="section-title" id="gallery-title" data-reveal data-reveal-delay="1">Galeri Asih</h2>
+    </div>
+
+    <div class="gallery-grid" role="list">
+      <div class="gallery-item" role="listitem" tabindex="0" aria-label="Foto pra-nikah di kebun teh">
+        <img
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI4YNznnEkCTioxusbpjcyR-wyAy889C4pDiiZD7hFiB8EBr70i1-N-DrU68SpCZZQIBTP306AsfCsPJneZ0iXXk9tk4NZNdhY6OcygGJeJlQ8v_s-1C6WknogtCRhJYxMyLKlGIt5NhLc5ToZ8zhieL0dhjUrcvqHTrlSoliwIMPZQtrI-vuWWcLQZDK8CX3tyPEFr1ePOTITzNlRoXp6B7aKL9hudZLYT1HIjVREzqch-bpwL1JM69LlF50Wbu5WX_ucIZs51p8"
+          alt="Pasangan di kebun teh Bandung"
+          loading="lazy"
+        />
+      </div>
+      <div class="gallery-item" role="listitem" tabindex="0" aria-label="Dekorasi bunga pernikahan">
+        <img
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9iq6PiyJ79v82uQZOSMeD3ZSy3ZBDCw7PAdK9z2y7gvM66PwsxthEhulTc-Z0nmSviOxAjJyMlnsHwpK6Md4QCoGtk6iJTbMzipVkgzsVTgabHiHvv8jKBfPmoReAFRAvRlhQcFlvaYwsewIUfaukbGBe-4qQFG6CMkotxHnE7W_18GExMdwOfhgSbCjr_oDaz69JCT2y76nb50KqrYTj3m0jzP-EL0NKuESkuazcoPg3OkzUmQxIcUiSoPAVqxNSlH17JqJTJeI"
+          alt="Dekorasi bunga Sunda"
+          loading="lazy"
+        />
+      </div>
+      <div class="gallery-item" role="listitem" tabindex="0" aria-label="Momen candid bersama">
+        <img
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmm-Tn5zsRkHKmXASsMPwXyOplr2uE6du8V8ICa86TYNqbtS9Zn3dZ1-dZl7YM0JskHHsOUH8Ls-x0dfNhz8otknZNwGQf47OTmZCM6DPtQBZYUo--Iu3LAUYrgpnMl4TcSOV_V-CbzO_L1cDnIFisbNcG3oXfo7djhFcw-bL0kA_r3j83wX8WBA9kwtuXILaKbS4POOVj5TyjF-HQwjCZiVFdN3WUbsJM3bZYrzrYR5pyBqFuKzhR-yEBybqhp3zXp8SVdxJjQq4"
+          alt="Candid tawa bersama"
+          loading="lazy"
+        />
+      </div>
+      <div class="gallery-item" role="listitem" tabindex="0" aria-label="Foto utama pasangan">
+        <img
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGKTpMK8-6o4ndcWeB-2901DsnRCNjMHpLUtcnx3IgnfmzFWO4FecWe2i4WQa7pGGrRVnaa59g1ru_tBKyacICVA1xjbLgifiF0tOxW6Vt_JrqPZ18vi2JoHRQKL3iU07dNtI3hzlzvlhoTL3zLzsjDI8IWyBHDX-QBljq5jpqxAZsYvtPlgK7qT96h6TvbakPMso4nzW1yBMhyNbsHMALnTVgLGJ6_4S6ut-ipgcUr-C_9A93Ib0MQ7ugvl6fGTYWFeX53C8Pyag"
+          alt="Foto utama pasangan"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     DIGITAL GIFT
+     ===================================================== -->
+<section id="gift" class="gift-section" aria-labelledby="gift-title">
+  <div class="container">
+    <span class="gift-icon material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">featured_seasonal_and_gifts</span>
+    <span class="section-eyebrow" data-reveal>Tawis Kadeudeuh</span>
+    <h2 class="section-title" id="gift-title" data-reveal data-reveal-delay="1">Kado Digital</h2>
+    <p class="section-subtitle" data-reveal data-reveal-delay="2">
+      Pikeun kulawarga sareng rerencangan anu bade masihan tawis kadeudeuh.
+    </p>
+
+    <div class="gift-cards">
+      <div class="gift-card" data-reveal>
+        <p class="gift-card-bank">Bank Mandiri</p>
+        <p class="gift-card-number">1234 5678 9012</p>
+        <div class="gift-card-footer">
+          <span class="gift-card-name">a.n Aria Larasati</span>
+          <button class="btn-copy" aria-label="Salin nomor rekening Bank Mandiri">Salin Nomor</button>
+        </div>
+      </div>
+      <div class="gift-card" data-reveal data-reveal-delay="1">
+        <p class="gift-card-bank">Bank BCA</p>
+        <p class="gift-card-number">0987 6543 210</p>
+        <div class="gift-card-footer">
+          <span class="gift-card-name">a.n Dirga Syahputra</span>
+          <button class="btn-copy" aria-label="Salin nomor rekening Bank BCA">Salin Nomor</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     RSVP + GUESTBOOK
+     ===================================================== -->
+<section id="rsvp" class="rsvp-section" aria-labelledby="rsvp-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-eyebrow" data-reveal>Konfirmasi Kahadiran</span>
+      <h2 class="section-title" id="rsvp-title" data-reveal data-reveal-delay="1">Hadir Bersama Kami</h2>
+    </div>
+
+    <div class="rsvp-grid">
+      <!-- RSVP Form -->
+      <div data-reveal>
+        <p class="rsvp-form-desc">
+          Mangga eusi formulir di handap ieu pikeun mastikeun kahadiran anjeun dina dinten kabagjaan kami.
+        </p>
+        <form id="rsvp-form" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="rsvp-name">Nami Lengkep</label>
+            <input class="form-input" id="rsvp-name" type="text" placeholder="Masukkan nama Anda" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="rsvp-attend">Kahadiran</label>
+            <select class="form-select" id="rsvp-attend" required>
+              <option value="hadir">Hadir</option>
+              <option value="tidak">Teu Bisa Hadir</option>
+              <option value="ragu">Masih Ragu</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="rsvp-count">Jumlah Tamu</label>
+            <input class="form-input" id="rsvp-count" type="number" min="1" max="10" value="1" required />
+          </div>
+          <button type="submit" class="btn-submit">Kirim Konfirmasi</button>
+        </form>
+      </div>
+
+      <!-- Guestbook -->
+      <div data-reveal data-reveal-delay="1">
+        <div class="guestbook-card">
+          <h3 class="guestbook-title">Buku Tamu &amp; Ucapan</h3>
+          <div class="guestbook-messages" id="guestbook-list" role="log" aria-live="polite" aria-label="Ucapan tamu">
+            <!-- Messages injected via JS -->
+          </div>
+          <form class="guestbook-form" id="guestbook-form" novalidate>
+            <input
+              class="guestbook-input"
+              id="guest-name-input"
+              type="text"
+              placeholder="Nama Anda…"
+              required
+              autocomplete="name"
+            />
+            <textarea
+              class="guestbook-input"
+              id="guest-msg-input"
+              rows="2"
+              placeholder="Tulis ucapan Anda di sini…"
+              required
+            ></textarea>
+            <button type="submit" class="guestbook-submit">Kirim Ucapan</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     FOOTER
+     ===================================================== -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <p class="footer-logo">Aria &amp; Dirga</p>
+    <p class="footer-quote">
+      "Baarakallahu laka wa baaraka 'alaika wa jama'a bainakuma fii khair."<br />
+      Mugi Allah ngaberkahan anjeun sareng ngahijikeun dina kasaéan.
+    </p>
+    <nav class="footer-links" aria-label="Footer links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Contact Support</a>
+    </nav>
+    <p class="footer-copy">© 2024 Aria &amp; Dirga Wedding Invitation. Created with Love.</p>
+  </div>
+</footer>
+
+<!-- =====================================================
+     BOTTOM NAV (Mobile only)
+     ===================================================== -->
+<nav class="bottom-nav" aria-label="Navigasi bawah mobile">
+  <a href="#" class="bottom-nav-item active" aria-label="Beranda">
+    <span class="material-symbols-outlined">home</span>
+    <span class="nav-label">Home</span>
+  </a>
+  <a href="#rsvp" class="bottom-nav-item" aria-label="Ucapan">
+    <span class="material-symbols-outlined">chat</span>
+    <span class="nav-label">Wishes</span>
+  </a>
+  <a href="#gift" class="bottom-nav-item" aria-label="Kado">
+    <span class="material-symbols-outlined">payments</span>
+    <span class="nav-label">Gift</span>
+  </a>
+  <a href="#event" class="bottom-nav-item" aria-label="Lokasi">
+    <span class="material-symbols-outlined">location_on</span>
+    <span class="nav-label">Location</span>
+  </a>
+</nav>
+
+<!-- =====================================================
+     LIGHTBOX
+     ===================================================== -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto diperbesar">
+  <button id="lightbox-close" class="lightbox-close" aria-label="Tutup foto">
+    <span class="material-symbols-outlined">close</span>
+  </button>
+  <img id="lightbox-img" src="" alt="Foto diperbesar" />
+</div>
+
+<!-- JS -->
+<script src="main.js"></script>
+</body>
+</html>
